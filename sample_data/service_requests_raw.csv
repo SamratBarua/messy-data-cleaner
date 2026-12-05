@@ -1,0 +1,64 @@
+Request ID,Requester Name,Email,Phone,Request Type,Date Opened,State,ZIP,Status,Est Cost
+SR-1038,Priya Garcia,priya.garcia@example.org,272.555.0187,Missed Trash Pickup  ,29-Jul-2026, Pa ,19103,in progress,348
+sr-1032,Lena Kim,lena.kim@example.org,386.555.0162,Missed Trash Pickup ,02/14/26,New Jersey,07102,WIP,"$2,683.50"
+SR-1033,"PATEL, eli",eli.patel@example.com,+1 501-555-0128,Noise Complaint,02/13/26,nj,07102,Done,"$1,807.50"
+SR-1055,Omar Garcia,omar.garcia@example.com,3335550169,Streetlight Out,2026-02-05,NJ,8608,in progress,$882.00
+SR-1050,Victor Chen,victor.chen@example.com,(516) 555-0156,Park Maintenance ,06/30/2026,NJ,08608,assigned,$685.00
+sr-1054,  kai   okafor ,kai.okafor@example.org,(325) 555-0158,Noise Complaint,17-Jan-2026,DE,19901,assigned,291
+SR-1006,Marcus Haddad,marcus.haddad@example.org,7495550196,Noise Complaint ,2026-07-17,Pennsylvania,19103,Done,
+SR-1008,Omar Patel,no-email-given,,Park Maintenance ,10/18/2026,nj,08608,in progress,$547.00
+SR-1059,Ravi Garcia,ravi.garcia@example.com,7755550171,Noise Complaint,"Feb 04, 2026",new york,10001,closed,492
+SR-1019,Omar Smith-Jones,omar.smith-jones@example.org,,Graffiti  ,29-Jun-2026,new york,10001,pending vendor,$283.00
+sr-1035,"NGUYEN, kai",kai.nguyen@example.org,499.555.0189,Noise Complaint ,2026-04-10,PA,17101,Done,$233.00
+SR-1031,Maya Walker,maya.walker@example.com,,Park Maintenance ,"Sep 08, 2026",new york,10001,canceled,about 200
+SR-1028,Tom Patel,tom.patel@example.org,(967) 555-0169,Missed Trash Pickup,2026-07-14,DE,1910,in progress,"$2,384.50"
+SR-1017,Priya Moreau,priya.moreau@example.com,240.555.0145,Noise Complaint,2026-10-07,New Jersey,08608,closed,$646.00
+SR-1013,Zara Moreau,zara.moreau@example.com,,Pothole  ,13/45/2026,New Jersey,07102,canceled,$120.00
+SR-1007,  maya   diaz ,maya.diaz@example.com,,Missed Trash Pickup ,2026-09-14,DE,19901,WIP,$158.00
+SR-1040,Leo Moreau,LEO.MOREAU@EXAMPLE.ORG,,Noise Complaint ,06/15/26,NY,10001,closed,
+SR-1056,Sofia Kim,SOFIA.KIM@EXAMPLE.ORG,+1 807-555-0113,Park Maintenance,31-Mar-2026,PA,17101,resolved,
+SR-1052,Maya Nguyen,maya.nguyen@example.org,8345550171,Park Maintenance,2026-08-21, Pa ,17011,WIP,318
+SR-1029,Grace Walker,GRACE.WALKER@EXAMPLE.COM,(820) 555-0177,Streetlight Out ,2026-03-20,PA.,19103,WIP,"$3,323.50"
+sr-1016,Grace Diaz,grace.diaz@example.org,3335550181,Streetlight Out  ,"Apr 15, 2026",Atlantis,19901,Open,"$1,749.50"
+SR-1051,Marcus Garcia,marcus.garcia@example.org,(317) 555-0159,Streetlight Out,"Mar 09, 2026",nj,07102,closed,"$1,363.50"
+sr-1047,Victor Smith-Jones,victor.smith-jones@example.com,5005550145,Graffiti,08/11/2026,PA.,17011,NEW,152
+SR-1015,Lena Garcia,lena.garcia@example.com,879.555.0113,Missed Trash Pickup,2026-02-05,DE,19901,canceled,498
+sr-1009,Victor Okafor,VICTOR.OKAFOR@EXAMPLE.ORG,(260) 555-0129,Pothole ,2026-08-13,DE,19901,Done,$280.00
+SR-1003,Priya Brown,priya.brown@example.com,+1 589-555-0135,Noise Complaint ,07/05/2026,Delaware,19901,WIP,727
+SR-1039,Marcus O'Neil,marcus.oneil@example.org,+1 511-555-0189,Missed Trash Pickup  ,18-Mar-2026,New Jersey,07102,canceled,111
+SR-1046,Daniel Brown,daniel.brown@example.com,,Graffiti ,"Jan 08, 2026",NY,10001,in progress,208
+SR-1036,Hugo Rossi,hugo.rossi@example.com,,Missed Trash Pickup,04/05/2026,DE,19901,closed,"$1,510.50"
+SR-1042,"WALKER, zara",zara.walker@example.org,473.555.0170,Missed Trash Pickup ,"Oct 05, 2026",PA,19103,canceled,"$2,737.50"
+SR-1044,Chloe Smith-Jones,chloe.smith-jones@example.org,+1 793-555-0184,Streetlight Out ,05-Feb-2026,New Jersey,07102,resolved,
+SR-1048,"GARCIA, tom",tom.garcia@example.com,,Streetlight Out,"Jul 15, 2026",Pennsylvania,17101,WIP,196
+SR-1004,Priya Haddad,leo.kim(at)example.com,4345550104,Graffiti ,2026-10-01,NJ,07102,canceled,$438.00
+SR-1060,Leo Nguyen,leo.nguyen@example.com,3175550197,Park Maintenance,"Jun 30, 2026",DE,19901,WIP,$267.00
+SR-1021,Nora Haddad,nora.haddad@example.org,588.555.0186,Park Maintenance  ,03/05/26,Delaware,19901,open,468
+SR-1058,  kai   brown ,KAI.BROWN@EXAMPLE.ORG,+1 547-555-0158,Graffiti  ,2026-08-21,Delaware,19901,WIP,$768.00
+SR-1024,Ines Patel,INES.PATEL@EXAMPLE.ORG,,Graffiti,"Mar 04, 2026",New Jersey,7102,in progress,733
+SR-1011,Daniel Smith-Jones,DANIEL.SMITH-JONES@EXAMPLE.ORG,,Pothole,04/08/2026,NJ,07102,Done,
+SR-1057,Victor Rossi,victor.rossi@example.org,351.555.0108,Missed Trash Pickup  ,01-Feb-2026,PA.,17011,closed,"$1,602.50"
+SR-1030,Sofia Larsen,SOFIA.LARSEN@EXAMPLE.COM,(323) 555-0172,Missed Trash Pickup  ,"Jul 23, 2026",new york,10001,assigned,
+SR-1027,Marcus Rossi,marcus.rossi@example.org,,Noise Complaint,2026-07-19, Pa ,17011,Done,"$3,269.50"
+SR-1025,"CHEN, lena",grace.walker@example.con,+1 354-555-0129,Noise Complaint,05/03/2026,NY,10001,assigned,342
+SR-1014,Zara Kim,zara.kim@example.org,+1 274-555-0101,Park Maintenance  ,2026-04-15,DE,19901,resolved,184
+SR-1034,Eli Brown,eli.brown@example.org,960.555.0168,Streetlight Out,"Aug 06, 2026",Delaware,19901,resolved,$514.00
+SR-1006,Marcus Haddad,marcus.haddad@example.org,7495550196,Noise Complaint ,2026-07-17,Pennsylvania,19103,Done,
+SR-1003,Priya Brown,priya.brown@example.com,+1 589-555-0135,Noise Complaint ,2026-12-01,Delaware,19901,closed,727
+SR-1041,Hugo O'Neil,hugo.oneil@example.org,(978) 555-0170,Graffiti,06/28/26,new york,10001,closed,"$1,437.50"
+SR-1053,Marcus O'Neil,marcus.oneil@example.com,,Graffiti  ,01/24/2026,New Jersey,07102,Done,$554.00
+SR-1005,Nora Smith-Jones,NORA.SMITH-JONES@EXAMPLE.ORG,,Graffiti,2026-07-22,NY,10001,NEW,302
+SR-1026,Eli Rossi,eli.rossi@example.com,+1 505-555-0196,Graffiti  ,01-Feb-2026,NY,10001,WIP,
+SR-1043,Omar Diaz,omar.diaz@example.com,7215550190,Graffiti ,"Jun 09, 2026",NJ,08608,NEW,
+SR-1037,Kai Haddad,kai.haddad@example.org,981.555.0126,Missed Trash Pickup  ,2026-09-25,NJ,8608,resolved,354
+SR-1010,Grace Brown,grace.brown@example.org,555-01,Noise Complaint  ,2026-10-20,NJ,08608,assigned,
+SR-1012,  grace   walker ,grace.walker@example.com,,Pothole  ,01/31/26,NY,10001,Done,"$2,392.50"
+sr-1001,"PATEL, daniel",DANIEL.PATEL@EXAMPLE.COM,,Pothole  ,05/06/2026,Delaware,19901,canceled,
+SR-1023,Aisha Patel,aisha.patel@example.org,(449) 555-0118,Pothole ,05/06/2026,pa,19103,resolved,$836.00
+SR-1022,N/A,victor.nguyen@example.org,,Missed Trash Pickup,08/09/2026,nj,08608,in progress,"$1,623.50"
+SR-1020,  lena   garcia ,lena.garcia@example.com,+1 245-555-0190,Pothole  ,20-Jan-2026,DE,19901,Open,
+SR-1049,Marcus Diaz,MARCUS.DIAZ@EXAMPLE.ORG,+1 502-555-0102,Missed Trash Pickup,22-Aug-2026,DE,19901,Done,"$1,342.50"
+SR-1045,Eli Okafor,eli.okafor@example.com,590.555.0149,Graffiti,06/14/2026,new york,10001,Done,"$2,339.50"
+SR-1018,Kai Diaz,kai.diaz@example.com,885.555.0194,Missed Trash Pickup,2026-05-02,New Jersey,07102,Done,$880.00
+SR-1012,  grace   walker ,grace.walker@example.com,,Pothole  ,01/31/26,NY,10001,Done,"$2,392.50"
+sr-1002,Lena Chen,lena.chen@example.org,(818) 555-0133,Noise Complaint ,23-Mar-2026,PA,17101,closed,

@@ -1,0 +1,8 @@
+request_id,requester_name,email,phone,request_type,date_opened,state,zip,status,est_cost,issues
+SR-1008,Omar Patel,no-email-given,,Park Maintenance,2026-10-18,NJ,08608,In Progress,547.00,email: invalid email 'no-email-given'
+SR-1019,Omar Smith-Jones,omar.smith-jones@example.org,,Graffiti,2026-06-29,NY,10001,pending vendor,283.00,status: unknown status 'pending vendor'
+SR-1031,Maya Walker,maya.walker@example.com,,Park Maintenance,2026-09-08,NY,10001,Cancelled,about 200,est_cost: amount 'about 200' has words in it
+SR-1013,Zara Moreau,zara.moreau@example.com,,Pothole,13/45/2026,NJ,07102,Cancelled,120.00,date_opened: unrecognized date '13/45/2026'
+SR-1016,Grace Diaz,grace.diaz@example.org,(333) 555-0181,Streetlight Out,2026-04-15,Atlantis,19901,Open,1749.50,state: unknown state 'Atlantis'
+SR-1010,Grace Brown,grace.brown@example.org,555-01,Noise Complaint,2026-10-20,NJ,08608,In Progress,,phone: phone '555-01' does not have 10 digits
+SR-1022,,victor.nguyen@example.org,,Missed Trash Pickup,2026-08-09,NJ,08608,In Progress,1623.50,requester_name: missing name
